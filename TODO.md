@@ -6,4 +6,5 @@ Just remember:
 1. hugo new content/posts/whatever.md
 2. create content
 3. git add content/posts/whatever.md
-4. git push
+4. git commit
+5. git push
