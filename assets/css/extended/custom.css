@@ -1,0 +1,5 @@
+/* Force underlines on main page and post content text links */
+.post-content a, .entry-content a {
+    text-decoration: underline !important;
+}
+
