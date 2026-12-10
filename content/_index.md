@@ -1,10 +1,9 @@
 ---
 title: "Home"
+description: "The things I'll be Googling in two years' time."
 ---
 
-# Michael Davies
-\
-Brian W. Kernighan, one of the creators of the C programming language and the \
+[Brian W. Kernighan](https://en.wikipedia.org/wiki/Brian_Kernighan), one of the creators of the C programming language and the
 Unix operating system once said,
 
 > *Do what you think is interesting, do something that you think is fun and worthwhile,*
@@ -12,7 +11,3 @@ Unix operating system once said,
 
 That has resonated with me for a while. This blog is a way of me writing things down that
 I found interesting at the time - mostly so I won't forget them :-)
-\
-\
-If you're curious about that, take a look at my [posts](/posts/) or
-find out [more about me](/about/).
