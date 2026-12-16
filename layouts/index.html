@@ -1,7 +1,51 @@
 {{ define "main" }}
-<article class="page">
-  <div class="post-content">
+<section class="home-hero glass">
+  <p class="home-eyebrow">{{ .Params.eyebrow | default "Notes & writing" }}</p>
+  <h1 class="home-title">{{ site.Title }}</h1>
+  {{- with .Description }}
+  <p class="home-lede">{{ . }}</p>
+  {{- end }}
+  <div class="home-intro post-content md-content">
     {{ .Content }}
   </div>
-</article>
+  <div class="home-actions">
+    <a class="glass-button glass-button--primary" href="{{ "posts/" | absLangURL }}">Read the posts</a>
+    <a class="glass-button" href="{{ "about/" | absLangURL }}">More about me</a>
+  </div>
+  {{- if site.Params.socialIcons }}
+  {{ partial "social_icons.html" (dict "align" "left") }}
+  {{- end }}
+</section>
+
+{{- $posts := where site.RegularPages "Section" "posts" }}
+{{- with first 4 $posts }}
+<section class="home-latest" aria-labelledby="home-latest-title">
+  <div class="home-section-head">
+    <h2 id="home-latest-title">Latest writing</h2>
+    <a class="home-more" href="{{ "posts/" | absLangURL }}">All posts &rarr;</a>
+  </div>
+  <div class="home-grid">
+    {{- range . }}
+    <article class="post-entry home-card">
+      <header class="entry-header">
+        <h3>{{ .Title }}</h3>
+      </header>
+      {{- with .Summary | plainify | htmlUnescape }}
+      <div class="entry-content">
+        <p>{{ . | truncate 160 }}</p>
+      </div>
+      {{- end }}
+      <footer class="entry-footer">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time>
+        {{- if site.Params.ShowReadingTime }}
+        <span aria-hidden="true">&middot;</span>
+        <span>{{ .ReadingTime }} min read</span>
+        {{- end }}
+      </footer>
+      <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
+    </article>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
 {{ end }}

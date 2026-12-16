@@ -12,6 +12,10 @@ theme = 'PaperMod'
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
 
+  [params.label]
+    icon = "/images/avatar.jpg"
+    iconHeight = 32
+
 [menu]
   [[menu.main]]
     identifier = "posts"
