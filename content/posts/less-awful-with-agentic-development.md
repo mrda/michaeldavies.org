@@ -1,5 +1,5 @@
 +++
-date = '2026-12-16T18:00:00+10:30'
+date = '2026-12-16T17:00:00+10:30'
 draft = false
 title = 'Less Awful With Agentic Development'
 +++
