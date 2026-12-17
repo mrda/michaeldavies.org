@@ -1,6 +1,6 @@
 ---
 title: "Home"
-description: "The things I'll be Googling in two years' time."
+description: "Things I'll be Googling in two years' time."
 ---
 
 [Brian W. Kernighan](https://en.wikipedia.org/wiki/Brian_Kernighan), one of the creators of the C programming language and the
